@@ -1,0 +1,9 @@
+input_wsl = ''
+input_windows = ''
+allow_untrusted_execution=false
+allow_network_during_verification=false
+max_bytes=2000000000
+max_files=100000
+jobs=1
+cache=false
+isolation="unverified"

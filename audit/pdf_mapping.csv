@@ -1,0 +1,21 @@
+pdf,location,theorem_label,lean_name,status,notes
+overview.pdf,page 2 / page 8,A,Desingularization.strictLogResolutionTheorem,compiled+axioms+kernel,PDF statement: reduced Noetherian quasi-excellent X; B closed empty interior containing Sing; F-finite positive residue char; one blowup; W regular; pi^-1(B) snc; iso over snc locus
+overview.pdf,page 2 / page 8,B/C,Desingularization.resolutionTheorem,compiled+axioms,Resolution of reduced quasi-excellent schemes by one blowup centred in Sing
+overview.pdf,page 2 / page 8,C,Desingularization.principalizationTheorem,compiled+axioms,Principalization by two blowups
+overview.pdf,page 2 / page 8,B/C,Desingularization.logResolutionOverQuasiExcellent,compiled+axioms,Log resolution over quasi-excellent schemes
+overview.pdf,page 2 / page 8,D/E,Desingularization.semistableReductionTheorem,compiled+axioms+kernel,Semistable reduction over every DVR
+overview.pdf,page 2 / page 8,D/E,Desingularization.semistableReductionFamilies,compiled+axioms,Semistable reduction for families over curves
+overview.pdf,page 2 / page 8,F,Desingularization.semistableLocalUniformizationResidueCharP,compiled+axioms,Semistable local uniformization in residue characteristic p
+overview.pdf,page 8,G,RationalConeComplexes.knudsenMumfordWaterman,name_mapped_only,Not compiled/checked in this audit
+overview.pdf,page 8,H,Desingularization.functorialResolutionCharZero,compiled+axioms,Functorial resolution in characteristic zero
+overview.pdf,page 8,H,Desingularization.functorialPrincipalizationCharZero,compiled+axioms,Functorial principalization in characteristic zero
+overview.pdf,page 8,J(iii),Desingularization.resolutionOverPerfectField,compiled+axioms+kernel,Resolution over perfect fields
+overview.pdf,page 8,M,Desingularization.LogResolution.ExistenceOfResolution.logResolutionOfFiniteFrobenius,name_mapped_only,Exact full name should be confirmed; not compiled in this audit
+overview.pdf,page 8,I,FunctorialOverPerfectFields.functorialResolution,name_mapped_only,Not compiled in this audit
+overview.pdf,page 8,I,FunctorialOverIntegers.functorialResolutionOverIntegers,name_mapped_only,Not compiled in this audit
+overview.pdf,page 8,J(i)-(iv),WeakFactorizationAndEmbedded.principalization,name_mapped_only,Not compiled in this audit
+overview.pdf,page 8,J(i)-(iv),WeakFactorizationAndEmbedded.embeddedResolution,name_mapped_only,Not compiled in this audit
+overview.pdf,page 8,J(i)-(iv),WeakFactorizationAndEmbedded.weakFactorization,name_mapped_only,Not compiled in this audit
+overview.pdf,page 8,J(i)-(iv),WeakFactorizationAndEmbedded.weakFactorizationWithBoundary,name_mapped_only,Not compiled in this audit
+overview.pdf,page 8,K/L,Together.Embedded.embeddedResolutionBySequence,name_mapped_only,Not compiled in this audit
+overview.pdf,page 8,K/L,Together.Embedded.locallyMonomialPrincipalization,name_mapped_only,Not compiled in this audit

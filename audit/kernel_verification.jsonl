@@ -1,0 +1,8 @@
+{"module":"Desingularization.LogResolution.ExistenceOfResolution.FunctorialResolution.SliceMaximalPoints.OpenFibres","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T212903Z","exit_code":0,"state":"PASS","fresh":false}
+{"module":"Desingularization.Main","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T213129Z","exit_code":0,"state":"PASS","fresh":false}
+{"module":"Desingularization.Statements","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T213502Z","exit_code":0,"state":"PASS","fresh":false}
+{"module":"Desingularization.SemistableReduction.StableCharts.StableChartsInAllAmbients","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T213529Z","exit_code":0,"state":"PASS","fresh":false}
+{"module":"Desingularization.SemistableReduction.LocalRefinement.ResolutionOverPerfectFields","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T213533Z","exit_code":0,"state":"PASS","fresh":false}
+{"module":"Desingularization.LogResolution.ResolutionOverIntegers.LogResolutionOverDedekind.LocalToGlobalLogResolution.MixedCharLogResolution.ComponentLogResolutionMixedChar","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T213540Z","exit_code":0,"state":"PASS","fresh":false}
+{"module":"Desingularization.SemistableReductionEveryDiscreteValuationRing","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T213554Z","exit_code":0,"state":"PASS","fresh":false}
+{"module":"Desingularization.LogResolution.ResolutionOverIntegers.CohenRings.RegularDescent.GradingFromCoaction","tool":"leanchecker","lean":"4.33.1","run_id":"kernel-20261207T213607Z","exit_code":0,"state":"PASS","fresh":false}

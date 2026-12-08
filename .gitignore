@@ -1,0 +1,8 @@
+workspace/
+source/
+papers/
+logs/
+state/
+downloads/
+pdf_text/
+__pycache__/
